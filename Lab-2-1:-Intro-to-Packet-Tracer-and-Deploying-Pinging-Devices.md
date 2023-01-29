@@ -7,3 +7,5 @@ I was a bit confused trying to figure out what wires I was supposed to use becau
 To access the terminal on the packet tracer PC you click on it and go to desktop and choose command prompt.
 
 To show all ports in packet tracer you go to options -> preferences -> check always show port labels in logical workspace.
+
+The only command used in this lab was the ping command which requests a small bit of data from the given ip or url. It then displays the response time, dropped packets, and status.
