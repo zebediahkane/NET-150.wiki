@@ -13,16 +13,4 @@ This was much easier and faster to do than the static routing.
 Rip routing is a dynamic routing protocol that will automatically update the router's routing tables making it much easier to set up network connections.
 
 The steps I took to create dynamic were:
-CLI tab
-enter
-enable
-enter
-config
-enter
-enter
-router rip
-enter
-version 2
-enter
-network <IP>
-exit
+CLI tab, enter, enable, enter, config, enter, enter, router rip, enter, version 2, enter, network <IP>, exit
