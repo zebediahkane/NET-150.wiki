@@ -1,0 +1,1 @@
+I accidentally set up my vlan access configuration with the CLI in the switch. I was a little confused and this is how I did it in my homework. Right after I did that I figured out how to do it the way in the directions.
